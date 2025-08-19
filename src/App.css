@@ -1,0 +1,171 @@
+body{
+  background-color: #cccccc;
+  background-image: url("assets/pay-inator.png");
+}
+
+.App {
+  text-align: center;
+  /* background-color: #282c34; */
+  -webkit-user-select: none; /* For Safari */
+  -moz-user-select: none; /* For Firefox */
+  -ms-user-select: none; /* For Internet Explorer/Edge */
+  user-select: none; /* Standard syntax for modern browsers */
+  
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.Descon-logo {
+  height: 120px;
+  width: 120px;
+  pointer-events: none;
+  /* animation: squareToCircle infinite 1s linear; */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+  /* .Descon-logo {
+    animation: squareToCircle infinite 1s linear;
+  } */
+}
+
+.App-header {
+  /* background-color: #282c34; */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.Descon-label{
+  position: relative;
+  top: 3px;
+  color: blueviolet;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* .modal-root {
+  font-family: 'Times New Roman', cursive, sans-serif !important;
+} */
+
+
+.retro-ui {
+	 font-family: 'Comic Sans MS', cursive, sans-serif !important;
+}
+
+@keyframes example {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+
+
+@keyframes squareToCircle {
+    0% {
+      border-radius: 0 0 0 0;
+    }
+    25% {
+      border-radius: 50% 0 0 0;
+    }
+    50% {
+      border-radius: 50% 50% 0 0;
+    }
+    75% {
+      border-radius: 50% 50% 50% 0;
+    }
+    100% {
+      border-radius: 50% 50% 50% 50%;
+    }
+}
+
+
+.navbar-parent {
+  position: relative;
+  min-height: 100vh;
+}
+
+.navbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 20px;
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2d2de6;
+  color: #fff;
+  padding: 1rem;
+  
+}
+
+.navbar-icon{
+  height: 60px;
+  width: 60px;
+}
+
+.navbar-left .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-left {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar-left .nav-links {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-button {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-left .nav-links li {
+  margin-right: 1rem;
+  display: flex;
+}
+
+.navbar-left .nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
